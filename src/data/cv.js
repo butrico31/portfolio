@@ -54,46 +54,52 @@ export const cv = {
     },
     
   ],
+  // `fluxo` desenha o caminho dos dados de cada trabalho.
   projetos: [
     {
-      index: '01',
+      title: 'NeuroCorp',
+      client: 'Projeto pessoal',
+      description:
+        'WhatsApp, agente de IA e CRM no mesmo fluxo. Atende várias empresas e mantém o contexto entre a conversa e a operação.',
+      fluxo: ['WhatsApp', 'Agente de IA', 'CRM'],
+      tags: ['React', 'Node.js', 'PostgreSQL', 'Redis', 'Docker', 'OpenAI'],
+      repo: 'github.com/butrico31/NeuroCorp',
+    },
+    {
       title: 'SakaTech',
-      client: 'Projeto acadêmico · Node.js',
+      client: 'Projeto acadêmico',
       year: '2025',
+      description:
+        'API REST com autenticação JWT e autorização por papéis. Stripe para cobrança e estorno, bcrypt para senhas.',
+      fluxo: ['Login com JWT', 'API em Node.js', 'Cobrança no Stripe'],
       tags: ['Node.js', 'MongoDB', 'Stripe', 'JWT'],
-      description:
-        'API REST com autenticação JWT e autorização por papéis. Stripe para cobrança e estorno, MongoDB para dados, bcrypt para senhas, versionamento completo em Git.',
-      tone: 'brand',
     },
     {
-      index: '02',
       title: 'FinancSUS',
-      client: 'Projeto acadêmico · Node.js + Vue',
+      client: 'Projeto acadêmico',
       year: '2025',
-      tags: ['Vue.js', 'OAuth2', 'Mercado Pago'],
       description:
-        'Doações em modelo marketplace: split via Mercado Pago com OAuth2, autenticação JWT, front-end responsivo em Vue com login, gestão de conta e upload de imagens.',
-      tone: 'brand-deep',
+        'Doações em modelo marketplace, com login, gestão de conta, upload de imagens e divisão do pagamento entre as partes.',
+      fluxo: ['Front-end em Vue', 'API com OAuth2', 'Split no Mercado Pago'],
+      tags: ['Vue.js', 'Node.js', 'OAuth2', 'JWT'],
     },
     {
-      index: '03',
       title: 'Onboarding automatizado',
       client: 'Imersa Tecnologia',
       year: '2025',
-      tags: ['N8N', 'Spring Boot', 'WhatsApp'],
       description:
-        'Fluxo que recebe o cliente, gera contrato, dispara mensagens no WhatsApp e cria as tarefas no CRM sem ninguém digitar duas vezes.',
-      tone: 'brand',
+        'O cliente entra, o contrato é gerado, as mensagens saem e as tarefas aparecem no CRM sem ninguém digitar duas vezes.',
+      fluxo: ['Novo cliente', 'Contrato', 'WhatsApp', 'Tarefas no CRM'],
+      tags: ['N8N', 'Spring Boot', 'WhatsApp'],
     },
     {
-      index: '04',
       title: 'CRM sobre ClickUp',
       client: 'Imersa Tecnologia',
       year: '2025',
-      tags: ['ClickUp API', 'Node.js'],
       description:
         'Pipeline comercial, campos customizados e integrações que transformaram uma ferramenta de tarefas no CRM da operação.',
-      tone: 'brand-deep',
+      fluxo: ['Integrações', 'API do ClickUp', 'Pipeline comercial'],
+      tags: ['ClickUp API', 'Node.js'],
     },
   ],
   entregas: [
@@ -106,7 +112,7 @@ export const cv = {
     ['Linguagens', ['JavaScript', 'Java']],
     ['Back-end', ['Node.js', 'Spring Boot', 'APIs REST', 'JWT', 'bcrypt']],
     ['Front-end', ['Vue.js', 'React', 'LWC']],
-    ['Dados', ['MongoDB']],
+    ['Dados', ['PostgreSQL', 'MongoDB', 'Redis']],
     ['Integrações', ['Stripe', 'Mercado Pago', 'OAuth2', 'N8N', 'ClickUp', 'Salesforce']],
     ['Infra', ['Git', 'Docker', 'SSL', 'CI/CD básico']],
   ],
